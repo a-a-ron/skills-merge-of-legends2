@@ -1,0 +1,18 @@
+<img alt="Our sacred tree falls to a force of many heads. I see 4,221 possible futures, but only one compiles... Modelwrite or simple tracebinder, show me your generation's eye so I may confirm your path. " src="https://github.com/user-attachments/assets/b9f38070-d1d3-4fdb-9d71-02609d223538" />
+
+## Copilot Fundamentals
+
+1. Verify that you understand Copilot best practices.
+1. In the next 3 comments, select the correct answer checkbox.
+1. Copilot will grade your response quickly after each selection.
+
+<details>
+<summary>Having trouble? 🤷</summary><br/>
+
+> 💡 **Tip:** Think like a strong Copilot user: clear prompts, then review and validate results.
+
+```txt
+Prompt quality + verification = reliable AI-assisted coding
+```
+
+</details>
